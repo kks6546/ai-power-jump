@@ -1,0 +1,6 @@
+{
+  "name": "AI 파워 오비",
+  "description": "귀여운 로봇과 함께 하늘 섬을 뛰어넘는 3D 파쿠르 오비 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
